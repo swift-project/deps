@@ -24,11 +24,6 @@ jobs:
             profile_build: profile_win
             profile_host: profile_win
             platform: win
-          - name: macOS x86
-            os: macos-26
-            profile_build: profile_mac_arm
-            profile_host: profile_mac
-            platform: mac
           - name: macOS Apple Silicon
             os: macos-26
             profile_build: profile_mac_arm
